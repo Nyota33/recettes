@@ -34,6 +34,9 @@ jobs:
           restore-keys: recettes-images-
       - name: Build recipe website
         run: recettes build recipes --destination site --title "Recettes de Nyota" --lang fr
+      - name: Compute picture cache key
+        id: cache-key
+        run: echo "key=recettes-images-${{ hashFiles('.recettes-cache/**') }}" >> "$GITHUB_OUTPUT"
       - name: Save picture cache
         if: steps.cache-key.outputs.key != steps.restore-cache.outputs.cache-matched-key
         uses: actions/cache/save@v4
