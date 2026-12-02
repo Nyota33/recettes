@@ -3,7 +3,7 @@ title: Crème de marrons
 portions: 3
 preparation: 10min
 cuisson: 35min
-tags: dessert, base, thermomix
+tags: dessert, base, thermomix, favori
 lang: fr
 ---
 
